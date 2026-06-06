@@ -47,7 +47,7 @@ body::after {
 
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
-button { font-family: inherit; cursor: pointer; border: none; background: none; }
+button { font-family: inherit; color: inherit; cursor: pointer; border: none; background: none; }
 
 .wrap { width: min(1180px, 92vw); margin: 0 auto; }
 
@@ -344,7 +344,7 @@ section { position: relative; }
 }
 .menu-row:last-child { border-bottom: none; }
 .menu-row:hover { background: rgba(184,212,58,0.05); padding-left: 1rem; }
-.menu-row .name { font-size: 1.18rem; font-weight: 500; }
+.menu-row .name { font-size: 1.18rem; font-weight: 500; color: var(--cream); }
 .menu-row .dur { font-family: var(--font-cond); letter-spacing: 0.1em; font-size: 0.78rem; color: var(--muted); text-transform: uppercase; }
 .menu-row .leader { border-bottom: 1px dotted rgba(154,160,136,0.35); transform: translateY(-4px); }
 .menu-row .price {
